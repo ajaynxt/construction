@@ -1,0 +1,9 @@
+{
+  "name": "Stonecrest Developers Demo by AJAYNXT",
+  "short_name": "Stonecrest",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F2EFE9",
+  "theme_color": "#B36A3F",
+  "icons": []
+}

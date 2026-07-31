@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en" data-mode="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#b36a3f">
+  <meta name="description" content="Stonecrest Developers is a fictional construction and real-estate website concept by AJAYNXT with project discovery, site visits, progress, sustainability and custom design controls.">
+  <meta name="keywords" content="construction company website, real estate developer website demo, project website, site visit booking, AJAYNXT">
+  <meta name="author" content="Ajay Saini">
+  <meta name="creator" content="AJAYNXT">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://construction.ajaynxt.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Stonecrest Developers | AJAYNXT Demo">
+  <meta property="og:description" content="An original fictional construction and real-estate website concept designed by AJAYNXT.">
+  <meta property="og:url" content="https://construction.ajaynxt.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1600&q=88">
+  <meta property="og:site_name" content="AJAYNXT Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title>Stonecrest Developers | Construction Website Demo by AJAYNXT</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"Organization",
+        "@id":"https://ajaynxt.com/#organization",
+        "name":"AJAYNXT",
+        "url":"https://ajaynxt.com/",
+        "telephone":"+91-99295-62585",
+        "email":"ajayx3neha@gmail.com",
+        "sameAs":["https://www.instagram.com/ajay_nxt_/"]
+      },
+      {
+        "@type":"Person",
+        "@id":"https://ajaynxt.com/#ajay-saini",
+        "name":"Ajay Saini",
+        "jobTitle":"Website Designer and Developer",
+        "url":"https://ajaynxt.com/",
+        "worksFor":{"@id":"https://ajaynxt.com/#organization"}
+      },
+      {
+        "@type":"WebSite",
+        "@id":"https://construction.ajaynxt.com/#website",
+        "url":"https://construction.ajaynxt.com/",
+        "name":"Stonecrest Developers Demo",
+        "creator":{"@id":"https://ajaynxt.com/#ajay-saini"},
+        "publisher":{"@id":"https://ajaynxt.com/#organization"}
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="demo-strip" role="note">
+    <span>THIS IS NOT AN OFFICIAL CONSTRUCTION OR REAL-ESTATE BRAND WEBSITE</span>
+    <i aria-hidden="true"></i>
+    <strong>FICTIONAL DEMO DESIGNED BY AJAYNXT</strong>
+    <a href="https://ajaynxt.com/" target="_blank" rel="noopener">AJAYNXT.COM</a>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="Stonecrest home">
+      <img src="assets/logo-mark.svg" alt="" width="48" height="48">
+      <span>
+        <strong>STONECREST</strong>
+        <small>DEVELOPERS · BUILT WITH INTENT</small>
+      </span>
+    </a>
+
+    <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><b>Menu</b>
+    </button>
+
+    <nav id="mainNav" aria-label="Primary navigation">
+      <a href="#projects">Projects</a>
+      <a href="#sectors">Sectors</a>
+      <a href="#progress">Progress</a>
+      <a href="#sustainability">Sustainability</a>
+      <a href="#corporate">Corporate</a>
+      <a href="#careers">Careers</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="brochure-button" type="button" data-open-brochure>Brochure</button>
+      <button class="visit-button" type="button" data-open-visit>Book Site Visit</button>
+    </div>
+  </header>
+
+  <aside class="customizer" aria-label="Website appearance controls">
+    <button class="customizer-toggle" id="customizerToggle" type="button" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M6 14v6"/></svg>
+      Customize
+    </button>
+
+    <div class="customizer-panel" id="customizerPanel">
+      <div class="customizer-head">
+        <div>
+          <small>AJAYNXT STYLE LAB</small>
+          <h2>Make it yours.</h2>
+        </div>
+        <button id="customizerClose" type="button" aria-label="Close customizer">×</button>
+      </div>
+
+      <section>
+        <div class="control-title">
+          <h3>Colour Theme</h3>
+          <span id="colourStatus">Auto · 3 sec</span>
+        </div>
+
+        <div class="swatches" id="themeSwatches"></div>
+
+        <label>
+          Unlimited custom colour
+          <div class="colour-row">
+            <input id="customColour" type="color" value="#b36a3f" aria-label="Choose custom colour">
+            <input id="customHex" type="text" value="#B36A3F" maxlength="7" aria-label="Enter HEX colour">
+          </div>
+        </label>
+
+        <button class="lock-button" id="lockColour" type="button">
+          <span>Lock Colour</span><b>Unlocked</b>
+        </button>
+      </section>
+
+      <section>
+        <div class="control-title">
+          <h3>Luxury Font</h3>
+          <span id="fontStatus">Auto · 3 sec</span>
+        </div>
+
+        <label>
+          Manual heading font
+          <select id="fontSelect">
+            <option value="Manrope">Manrope</option>
+            <option value="Cormorant Garamond">Cormorant Garamond</option>
+            <option value="Playfair Display">Playfair Display</option>
+            <option value="Bodoni Moda">Bodoni Moda</option>
+            <option value="DM Serif Display">DM Serif Display</option>
+            <option value="Prata">Prata</option>
+          </select>
+        </label>
+
+        <button class="lock-button" id="lockFont" type="button">
+          <span>Lock Font</span><b>Unlocked</b>
+        </button>
+      </section>
+
+      <section>
+        <div class="control-title">
+          <h3>Appearance</h3>
+          <span id="modeStatus">Light</span>
+        </div>
+
+        <div class="mode-grid">
+          <button class="active" type="button" data-mode-value="light">Light</button>
+          <button type="button" data-mode-value="dark">Dark</button>
+          <button type="button" data-mode-value="system">System</button>
+        </div>
+      </section>
+
+      <button class="master-lock" id="lockBoth" type="button">Lock Both</button>
+      <button class="reset-button" id="resetCustomizer" type="button">Reset Auto Mode</button>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-media" role="img" aria-label="Contemporary architecture and city development"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow light">RESIDENTIAL · COMMERCIAL · INFRASTRUCTURE</p>
+        <h1>Building places<br>that move life forward.</h1>
+        <p>Thoughtful communities, dependable delivery and spaces designed for the way tomorrow works.</p>
+
+        <form class="project-search" id="heroSearch">
+          <label>Find a project</label>
+          <div class="search-grid">
+            <select id="heroType" aria-label="Project type">
+              <option value="All">All project types</option>
+              <option value="Residential">Residential</option>
+              <option value="Commercial">Commercial</option>
+              <option value="Infrastructure">Infrastructure</option>
+            </select>
+            <select id="heroLocation" aria-label="Project location">
+              <option value="All">All locations</option>
+              <option value="Jaipur">Jaipur</option>
+              <option value="Gurugram">Gurugram</option>
+              <option value="Noida">Noida</option>
+              <option value="Pune">Pune</option>
+            </select>
+            <button type="submit">Explore Projects</button>
+          </div>
+        </form>
+
+        <div class="hero-actions">
+          <button class="button button-accent" type="button" data-open-visit>Schedule Site Visit</button>
+          <a class="button button-outline" href="#story">Discover Stonecrest</a>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong>18</strong><span>Demo developments</span></div>
+        <div><strong>4</strong><span>Project sectors</span></div>
+        <div><strong>12</strong><span>Illustrative cities</span></div>
+        <p>All numbers and project information are fictional portfolio content.</p>
+      </div>
+
+      <a class="scroll-cue" href="#story">Scroll to explore <span>↓</span></a>
+    </section>
+
+    <section class="quick-actions">
+      <button type="button" data-open-visit>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 27h20M9 27V10l7-5 7 5v17M13 27v-7h6v7"/></svg>
+        <span><small>VISIT A PROJECT</small><strong>Book Site Visit</strong></span>
+      </button>
+      <button type="button" data-open-brochure>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h11l5 5v19H8z"/><path d="M19 4v6h6M12 16h8M12 21h8"/></svg>
+        <span><small>PROJECT DETAILS</small><strong>Request Brochure</strong></span>
+      </button>
+      <button type="button" data-open-callback>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 5h5l2 7-3 2c2 5 5 8 10 10l2-3 6 2v5c-13 2-24-8-22-23Z"/></svg>
+        <span><small>TALK TO OUR TEAM</small><strong>Request Callback</strong></span>
+      </button>
+      <a href="#progress">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 27V15M16 27V7M25 27V11M4 27h24"/></svg>
+        <span><small>TRACK DELIVERY</small><strong>View Progress</strong></span>
+      </a>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="section-index reveal"><span>01</span><p>THE COMPANY</p></div>
+      <div class="story-heading reveal">
+        <h2>Structure with purpose.<br>Places with permanence.</h2>
+      </div>
+      <div class="story-copy reveal">
+        <p>Stonecrest Developers is an original fictional brand created for the AJAYNXT portfolio. The concept combines premium real-estate storytelling with the operational clarity expected from a modern construction company.</p>
+        <p>The layout balances large architectural photography, project discovery, delivery progress, responsible-building communication and immediate enquiry actions.</p>
+        <a class="text-link" href="#projects">Explore developments <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="architecture-frame">
+      <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=2100&q=88" alt="Modern residential architecture with clean geometric lines" loading="lazy" width="2000" height="1150">
+      <div class="frame-copy">
+        <small>DESIGN PRINCIPLE</small>
+        <strong>Architecture that earns its place.</strong>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <header class="section-heading reveal">
+        <div>
+          <p class="eyebrow">FEATURED DEVELOPMENTS</p>
+          <h2>Projects for<br>how cities evolve.</h2>
+        </div>
+        <p>Use location, sector and status filters to help buyers and institutional clients reach the right project without digging through dense pages.</p>
+      </header>
+
+      <div class="project-toolbar reveal">
+        <label>
+          <span>Search project</span>
+          <input id="projectSearch" type="search" placeholder="Search by project or location">
+        </label>
+
+        <div class="project-filters" id="projectFilters">
+          <button class="active" type="button" data-project-filter="All">All</button>
+          <button type="button" data-project-filter="Residential">Residential</button>
+          <button type="button" data-project-filter="Commercial">Commercial</button>
+          <button type="button" data-project-filter="Infrastructure">Infrastructure</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card project-card-large reveal" data-project-category="Residential" data-project-location="Jaipur" data-keywords="aranya residences jaipur luxury residential apartments">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=88" alt="Luxury residential development with landscaped courtyard" loading="lazy" width="1500" height="1700">
+          <div class="project-shade"></div>
+          <div class="project-copy">
+            <div><small>RESIDENTIAL · JAIPUR</small><span>ONGOING</span></div>
+            <h3>Aranya Residences</h3>
+            <p>2, 3 & 4-bedroom residences around a shaded landscape spine.</p>
+            <button type="button" data-project="Aranya Residences" data-project-type="Residential" data-project-location="Jaipur" data-project-status="Ongoing" data-project-image="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=90">View Project</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-project-category="Commercial" data-project-location="Gurugram" data-keywords="vertex one gurugram office commercial business">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1300&q=88" alt="Premium modern office interior" loading="lazy" width="1200" height="950">
+          <div class="project-shade"></div>
+          <div class="project-copy">
+            <div><small>COMMERCIAL · GURUGRAM</small><span>NEW LAUNCH</span></div>
+            <h3>Vertex One</h3>
+            <p>High-performance workspaces with flexible floorplates.</p>
+            <button type="button" data-project="Vertex One" data-project-type="Commercial" data-project-location="Gurugram" data-project-status="New Launch" data-project-image="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=90">View Project</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-project-category="Infrastructure" data-project-location="Noida" data-keywords="eastern transit corridor noida infrastructure bridge roads">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1300&q=88" alt="Urban infrastructure and transport corridor" loading="lazy" width="1200" height="950">
+          <div class="project-shade"></div>
+          <div class="project-copy">
+            <div><small>INFRASTRUCTURE · NOIDA</small><span>ONGOING</span></div>
+            <h3>Eastern Transit Corridor</h3>
+            <p>Illustrative multi-modal urban-connectivity project.</p>
+            <button type="button" data-project="Eastern Transit Corridor" data-project-type="Infrastructure" data-project-location="Noida" data-project-status="Ongoing" data-project-image="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1600&q=90">View Project</button>
+          </div>
+        </article>
+
+        <article class="project-card project-card-wide reveal" data-project-category="Residential" data-project-location="Pune" data-keywords="stonecrest gardens pune township residential ready">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1700&q=88" alt="Contemporary homes with landscaped green space" loading="lazy" width="1600" height="980">
+          <div class="project-shade"></div>
+          <div class="project-copy">
+            <div><small>RESIDENTIAL · PUNE</small><span>READY</span></div>
+            <h3>Stonecrest Gardens</h3>
+            <p>A low-rise community designed around trees, courtyards and walkable streets.</p>
+            <button type="button" data-project="Stonecrest Gardens" data-project-type="Residential" data-project-location="Pune" data-project-status="Ready" data-project-image="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=90">View Project</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="projectEmpty" hidden>
+        <h3>No matching demo project</h3>
+        <p>Try another location or sector.</p>
+        <button class="button button-accent" type="button" data-open-callback>Ask Our Team</button>
+      </div>
+    </section>
+
+    <section class="sectors" id="sectors">
+      <div class="sector-intro reveal">
+        <p class="eyebrow light">WHAT WE BUILD</p>
+        <h2>One discipline.<br>Many scales.</h2>
+        <p>Stonecrest is presented as an integrated developer and constructor, connecting design, engineering, delivery and long-term value.</p>
+      </div>
+
+      <div class="sector-list">
+        <article class="reveal">
+          <span>01</span>
+          <div><small>HOMES & COMMUNITIES</small><h3>Residential</h3><p>High-rise residences, low-rise neighbourhoods and plotted developments.</p></div>
+        </article>
+        <article class="reveal">
+          <span>02</span>
+          <div><small>WORK & COMMERCE</small><h3>Commercial</h3><p>Offices, retail, mixed-use districts and hospitality-led developments.</p></div>
+        </article>
+        <article class="reveal">
+          <span>03</span>
+          <div><small>CONNECTIVITY & UTILITIES</small><h3>Infrastructure</h3><p>Transport, water, public-realm and utility projects.</p></div>
+        </article>
+        <article class="reveal">
+          <span>04</span>
+          <div><small>TURNKEY DELIVERY</small><h3>Contracting</h3><p>Design coordination, construction management and end-to-end delivery.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="progress section" id="progress">
+      <header class="section-heading reveal">
+        <div>
+          <p class="eyebrow">PROJECT PROGRESS</p>
+          <h2>Delivery made<br>visible.</h2>
+        </div>
+        <p>A client version can pull verified progress updates, photographs, milestones and regulatory documents from an admin panel.</p>
+      </header>
+
+      <div class="progress-picker reveal">
+        <label>
+          Choose demo project
+          <select id="progressProject">
+            <option value="aranya">Aranya Residences</option>
+            <option value="vertex">Vertex One</option>
+            <option value="corridor">Eastern Transit Corridor</option>
+          </select>
+        </label>
+        <div class="progress-meter">
+          <div><span>Overall construction</span><strong id="progressValue">68%</strong></div>
+          <div class="meter-track"><span id="progressBar" style="width:68%"></span></div>
+        </div>
+      </div>
+
+      <div class="progress-layout">
+        <div class="progress-photo reveal">
+          <img id="progressImage" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=88" alt="Construction progress on a modern building" loading="lazy" width="1500" height="1100">
+          <div><small>DEMO UPDATE</small><strong id="progressDate">Illustrative progress · July 2026</strong></div>
+        </div>
+
+        <div class="milestone-list reveal">
+          <article class="done"><span></span><div><small>01</small><strong>Site mobilisation</strong><p>Completed · Demo status</p></div></article>
+          <article class="done"><span></span><div><small>02</small><strong>Foundation and structure</strong><p>Completed · Demo status</p></div></article>
+          <article class="active"><span></span><div><small>03</small><strong>Facade and services</strong><p>In progress · Demo status</p></div></article>
+          <article><span></span><div><small>04</small><strong>Interior finishing</strong><p>Upcoming · Demo status</p></div></article>
+          <article><span></span><div><small>05</small><strong>Testing and handover</strong><p>Upcoming · Demo status</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sustainability" id="sustainability">
+      <div class="sustainability-media reveal">
+        <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1600&q=88" alt="Sustainable architecture surrounded by greenery" loading="lazy" width="1500" height="1500">
+      </div>
+
+      <div class="sustainability-copy reveal">
+        <p class="eyebrow">RESPONSIBLE BUILDING</p>
+        <h2>Less impact.<br>More lasting value.</h2>
+        <p>This section demonstrates how a developer can explain measurable design and construction commitments without making unverified certification claims.</p>
+
+        <div class="sustainability-grid">
+          <article><strong>Water</strong><span>Reuse, recharge and efficient fixtures</span></article>
+          <article><strong>Energy</strong><span>Passive design and efficient systems</span></article>
+          <article><strong>Materials</strong><span>Responsible sourcing and waste planning</span></article>
+          <article><strong>Landscape</strong><span>Shade, biodiversity and thermal comfort</span></article>
+        </div>
+
+        <button class="button button-dark" type="button" data-open-brochure>Request ESG Overview</button>
+      </div>
+    </section>
+
+    <section class="corporate" id="corporate">
+      <div class="corporate-copy reveal">
+        <p class="eyebrow light">INSTITUTIONAL & CORPORATE</p>
+        <h2>From brief<br>to built outcome.</h2>
+        <p>For offices, hospitality, industrial and public projects, the enquiry journey can capture scope, location, project stage and procurement model.</p>
+        <div class="corporate-tags">
+          <span>Design & Build</span><span>General Contracting</span><span>Project Management</span><span>Fit-out Delivery</span>
+        </div>
+        <button class="button button-light" type="button" data-open-corporate>Discuss a Project</button>
+      </div>
+      <div class="corporate-image reveal">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=88" alt="Architecture and development team in a modern office" loading="lazy" width="1500" height="1300">
+      </div>
+    </section>
+
+    <section class="careers section" id="careers">
+      <header class="section-heading reveal">
+        <div>
+          <p class="eyebrow">CAREERS</p>
+          <h2>Build your work<br>into the city.</h2>
+        </div>
+        <p>A simple careers area can present verified openings, team culture and safe application routes without clutter.</p>
+      </header>
+
+      <div class="career-layout">
+        <div class="career-image reveal">
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1500&q=88" alt="Construction professional reviewing a project site" loading="lazy" width="1400" height="1100">
+        </div>
+
+        <div class="career-list reveal">
+          <article><div><small>PROJECT DELIVERY</small><h3>Senior Project Engineer</h3><p>Demo role · Jaipur</p></div><button type="button" data-career="Senior Project Engineer">View Role</button></article>
+          <article><div><small>DESIGN MANAGEMENT</small><h3>Architectural Coordinator</h3><p>Demo role · Gurugram</p></div><button type="button" data-career="Architectural Coordinator">View Role</button></article>
+          <article><div><small>SAFETY</small><h3>EHS Manager</h3><p>Demo role · Noida</p></div><button type="button" data-career="EHS Manager">View Role</button></article>
+          <article><div><small>SALES</small><h3>Project Relationship Manager</h3><p>Demo role · Pune</p></div><button type="button" data-career="Project Relationship Manager">View Role</button></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="website-price section" id="website-price">
+      <div class="price-intro reveal">
+        <p class="eyebrow">DESIGNED BY AJAYNXT</p>
+        <h2>Need a website<br>that builds trust?</h2>
+        <p>Get a custom construction or real-estate website with project listings, progress updates, brochures, site visits, corporate enquiries, careers and admin-ready content controls.</p>
+
+        <div class="contact-grid">
+          <a href="tel:+919929562585"><small>CALL / WHATSAPP</small><strong>+91 99295 62585</strong></a>
+          <a href="mailto:ajayx3neha@gmail.com"><small>EMAIL</small><strong>ajayx3neha@gmail.com</strong></a>
+          <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="noopener"><small>INSTAGRAM</small><strong>@ajay_nxt_</strong></a>
+          <a href="https://ajaynxt.com/" target="_blank" rel="noopener"><small>PORTFOLIO</small><strong>AJAYNXT.COM</strong></a>
+        </div>
+      </div>
+
+      <form class="price-form reveal" id="priceForm" novalidate>
+        <div class="form-heading">
+          <small>CONSTRUCTION WEBSITE PROJECT</small>
+          <h3>Ask website price</h3>
+          <p>Your details will open in WhatsApp, ready to send.</p>
+        </div>
+
+        <label>
+          Full name
+          <input name="name" autocomplete="name" required>
+          <span class="field-error"></span>
+        </label>
+
+        <label>
+          Phone / WhatsApp
+          <input name="phone" inputmode="tel" autocomplete="tel" required>
+          <span class="field-error"></span>
+        </label>
+
+        <label>
+          Company name
+          <input name="company" autocomplete="organization">
+        </label>
+
+        <label>
+          Website requirement
+          <select name="type">
+            <option>Construction Company Website</option>
+            <option>Real Estate Developer Website</option>
+            <option>Infrastructure Portfolio</option>
+            <option>Project Website + Admin Panel</option>
+            <option>Contractor Company Website</option>
+            <option>Custom Requirement</option>
+          </select>
+        </label>
+
+        <label class="full">
+          Project details
+          <textarea name="message" rows="5" placeholder="Projects, site visits, brochures, admin panel or other requirements"></textarea>
+        </label>
+
+        <button class="button button-accent full" type="submit">Ask Price on WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <img src="assets/logo-mark-light.svg" alt="" width="58" height="58">
+      <strong>STONECREST</strong>
+      <small>FICTIONAL DEVELOPERS WEBSITE CONCEPT</small>
+    </div>
+
+    <nav class="footer-nav">
+      <strong>EXPLORE</strong>
+      <a href="#projects">Projects</a>
+      <a href="#sectors">Sectors</a>
+      <a href="#progress">Progress</a>
+      <a href="#sustainability">Sustainability</a>
+      <a href="#careers">Careers</a>
+    </nav>
+
+    <div class="footer-contact">
+      <strong>AJAYNXT</strong>
+      <a href="https://ajaynxt.com/" target="_blank" rel="noopener">ajaynxt.com</a>
+      <a href="tel:+919929562585">+91 99295 62585</a>
+      <a href="mailto:ajayx3neha@gmail.com">ajayx3neha@gmail.com</a>
+      <a href="https://www.instagram.com/ajay_nxt_/" target="_blank" rel="noopener">@ajay_nxt_</a>
+    </div>
+
+    <p class="footer-note">This is an AJAYNXT portfolio demo, not the official website of a real developer or contractor. Brand, projects, prices, locations, progress, awards, safety metrics and sustainability claims are fictional and must be replaced with verified client content before commercial use.</p>
+  </footer>
+
+  <div class="mobile-actions">
+    <a href="tel:+919929562585">Call</a>
+    <a href="https://wa.me/919929562585?text=Hello%20Ajay%2C%20I%20want%20a%20construction%20website." target="_blank" rel="noopener">WhatsApp</a>
+    <button type="button" data-open-brochure>Brochure</button>
+    <button type="button" data-open-visit>Site Visit</button>
+  </div>
+
+  <dialog class="project-modal" id="projectModal">
+    <button class="modal-close light-close" id="projectClose" type="button" aria-label="Close project details">×</button>
+    <div class="project-modal-media" id="projectModalMedia"></div>
+    <div class="project-modal-copy">
+      <p class="eyebrow">PROJECT DETAIL · DEMO</p>
+      <h2 id="projectModalTitle">Project</h2>
+      <div class="project-meta">
+        <span id="projectModalType">Residential</span>
+        <span id="projectModalLocation">Jaipur</span>
+        <span id="projectModalStatus">Ongoing</span>
+      </div>
+      <p>All project specifications, locations, timelines, inventory and availability are fictional placeholders.</p>
+      <div class="project-modal-actions">
+        <button class="button button-accent" type="button" id="projectVisit">Book Site Visit</button>
+        <button class="button button-dark" type="button" data-open-brochure>Request Brochure</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="form-modal" id="visitModal">
+    <button class="modal-close" id="visitClose" type="button" aria-label="Close site visit form">×</button>
+    <div class="modal-visual">
+      <img src="assets/logo-mark-light.svg" alt="">
+      <small>STONECREST · DEMO</small>
+      <h2>See the project<br>with clarity.</h2>
+      <p>This is a fictional site-visit enquiry for portfolio demonstration.</p>
+    </div>
+    <form class="modal-form" id="visitForm" novalidate>
+      <div class="form-heading">
+        <small>SITE VISIT · DEMO</small>
+        <h3>Schedule your visit</h3>
+      </div>
+      <label>Full name<input name="name" autocomplete="name" required><span class="field-error"></span></label>
+      <label>Phone / WhatsApp<input name="phone" inputmode="tel" autocomplete="tel" required><span class="field-error"></span></label>
+      <label>Project<select name="project"><option>Aranya Residences</option><option>Vertex One</option><option>Eastern Transit Corridor</option><option>Stonecrest Gardens</option></select></label>
+      <label>Preferred date<input name="date" type="date" required><span class="field-error"></span></label>
+      <label>Preferred time<select name="time"><option>10:00 AM – 12:00 PM</option><option>12:00 PM – 02:00 PM</option><option>03:00 PM – 05:00 PM</option></select></label>
+      <label>Visitors<select name="visitors"><option>1 Visitor</option><option>2 Visitors</option><option>3 Visitors</option><option>4+ Visitors</option></select></label>
+      <label class="full">Notes<textarea name="notes" rows="4" placeholder="Preferred unit, purpose or other note"></textarea></label>
+      <button class="button button-accent full" type="submit">Send Demo Enquiry on WhatsApp</button>
+    </form>
+  </dialog>
+
+  <dialog class="simple-modal" id="brochureModal">
+    <button class="modal-close light-close" id="brochureClose" type="button" aria-label="Close brochure request">×</button>
+    <div class="simple-modal-copy">
+      <img src="assets/logo-mark.svg" alt="" width="70" height="70">
+      <p class="eyebrow">BROCHURE REQUEST · DEMO</p>
+      <h2>Project information,<br>ready to share.</h2>
+      <p>No brochure file is downloaded in this portfolio demo. The button opens a WhatsApp enquiry for AJAYNXT.</p>
+      <a class="button button-accent" href="https://wa.me/919929562585?text=Hello%20Ajay%2C%20I%20am%20viewing%20the%20Stonecrest%20Developers%20demo.%20I%20want%20a%20brochure%20request%20feature." target="_blank" rel="noopener">Discuss Brochure Feature</a>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
